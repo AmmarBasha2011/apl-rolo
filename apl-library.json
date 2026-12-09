@@ -1,20 +1,20 @@
 {
-  "name": "rolo",
-  "package": "rolo",
-  "version": "1.0.0",
-  "title": "مكتبة rolo — مكتبة rolo للغة APL للغة APL",
-  "description": "مكتبة rolo للغة APL. كلمات عربية للغة APL تلف حزمة rolo.",
-  "entry": "rolo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rolo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rolo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rolo"
+ "name": "rolo",
+ "package": "rolo",
+ "version": "1.0.0",
+ "title": "مكتبة rolo للغة APL",
+ "description": "مكتبة rolo للغة APL. كلمات عربية للغة APL تلف حزمة rolo.",
+ "entry": "rolo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rolo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rolo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rolo"
 }
